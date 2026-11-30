@@ -1864,7 +1864,7 @@
    ],
    "chip": null,
    "fornavn": "Sander",
-   "gw_poeng": 42,
+   "gw_poeng": 52,
    "har_beste_gw": false,
    "har_verste_gw": false,
    "kaptein": "B.Fernandes",
@@ -1920,13 +1920,25 @@
      "vise": false
     },
     {
+     "kaptein": false,
+     "lag_kode": 4,
+     "motstander": null,
+     "mult": 1,
+     "navn": "Hall",
+     "poeng": 10,
+     "posisjon": 5,
+     "spilt": true,
+     "type": 2,
+     "vise": false
+    },
+    {
      "kaptein": true,
      "lag_kode": 1,
      "motstander": null,
      "mult": 2,
      "navn": "B.Fernandes",
      "poeng": 8,
-     "posisjon": 5,
+     "posisjon": 6,
      "spilt": true,
      "type": 3,
      "vise": false
@@ -1938,7 +1950,7 @@
      "mult": 1,
      "navn": "Tavernier",
      "poeng": 10,
-     "posisjon": 6,
+     "posisjon": 7,
      "spilt": true,
      "type": 3,
      "vise": false
@@ -1950,20 +1962,8 @@
      "mult": 1,
      "navn": "Groß",
      "poeng": 2,
-     "posisjon": 7,
-     "spilt": true,
-     "type": 3,
-     "vise": false
-    },
-    {
-     "kaptein": false,
-     "lag_kode": 43,
-     "motstander": null,
-     "mult": 1,
-     "navn": "Cherki",
-     "poeng": 0,
      "posisjon": 8,
-     "spilt": false,
+     "spilt": true,
      "type": 3,
      "vise": false
     },
@@ -2017,14 +2017,14 @@
     },
     {
      "kaptein": false,
-     "lag_kode": 4,
+     "lag_kode": 43,
      "motstander": null,
      "mult": 0,
-     "navn": "Hall",
-     "poeng": 10,
+     "navn": "Cherki",
+     "poeng": 0,
      "posisjon": 13,
-     "spilt": true,
-     "type": 2,
+     "spilt": false,
+     "type": 3,
      "vise": false
     },
     {
@@ -2853,6 +2853,6 @@
    "verste_gw_nr": 11
   }
  },
- "ferdig": false,
+ "ferdig": true,
  "gw": 12
 }
